@@ -2,6 +2,8 @@
 
 SaaS for Shopify freelancers — clients, Shopify audits, AI assistant, and billing in one workspace.
 
+Repository: [Eliott243/shoplegal](https://github.com/Eliott243/shoplegal)
+
 ## Stack
 
 - **Flutter** 3.2+
@@ -40,7 +42,7 @@ lib/
 │   ├── dashboard/, clients/, shopify_audit/, ai_assistant/
 │   └── settings/  # billing, theme, sign out
 └── shared/        # shell, widgets
-supabase/migrations/   # 001–003 schema + RLS
+supabase/migrations/   # 001–004 schema + RLS
 ```
 
 ## Plans
